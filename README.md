@@ -1,1 +1,0 @@
-# daily-love-for-princess-
